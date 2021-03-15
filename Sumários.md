@@ -1,7 +1,7 @@
 **Aulas**:
 * _15-03-2021_ - [Lesson 00 - Introduction and planning](#aula-00)
 * _15-03-2021_ - [Lesson 01 - Modern VMs, e.g. JVM, CLR](#aula-01)
-* _15-03-2021_ - [Lesson 03 - Components and Metadata](#aula-02)
+* _15-03-2021_ - [Lesson 02 - Components and Metadata](#aula-02)
 
 **Reference**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
