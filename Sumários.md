@@ -154,8 +154,8 @@ dotnet add reference ..\Logger\Logger.csproj
 * .net `typeof(...)` `<=>` Java `.class`
 * `GetType()` vs `typeof` -- run time `<versus>` compile time
 * **Custom attributes** usage:
+  * let developers annotate code, e.g. `[ToLog] string name; ...`
   * stored in metadata
-  * let developers annotate code
 * Defining new custom attribute: a class that extends `Attribute`
 * Inspecting  _custom attributes_ at runtime through the Reflection API:
   * `Attribute::IsDefined(MemberInfo, Type) --> boolean`
