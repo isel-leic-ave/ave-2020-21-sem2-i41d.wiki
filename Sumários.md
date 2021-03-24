@@ -161,18 +161,16 @@ dotnet add reference ..\Logger\Logger.csproj
   * `Attribute::IsDefined(MemberInfo, Type) --> boolean`
   * `Attribute::GetCustomAttribute(MemberInfo, Type) --> object`
   * `MemberInfo::GetCustomAttributes(MemberInfo, Type) ---> object[]`
-* **Custom attributes** with parameters. E.g.
+* **Custom attributes** with parameters. E.g:
   * `class ToLogAttribute : Attribute { public ToLogAttribute(String label) { ...`
   * Usage: `[ToLog("Blue and White")] string name; ...`
-* `AttributeUsageAttribute` => constraints on `target` and `AllowMultiple`
-* E.g.
+* `AttributeUsageAttribute` => constraints on `target` and `AllowMultiple`, E.g:
 ```csharp
 [AttributeUsage(AttributeTargets.Field | AttributeTargets.Method, AllowMultiple=true)]
 public class ToLogAttribute : Attribute {
     public ToLogAttribute(String label)
     {
       ...
-
 ```
 
 * SLIDES: [isel-AVE-2021-week1-reflection.pdf](slides/isel-AVE-2021-week1-reflection.pdf)
