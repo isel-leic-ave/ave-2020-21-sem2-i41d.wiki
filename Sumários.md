@@ -193,5 +193,5 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
 ```
 * Refactor `Logger` to minimize the use of Reflection checks:
   * Keep `Dictionary<Type, List<MemberInfo>>();`
-```
+***
 * SLIDES: [isel-AVE-2021-week3-types-at-runtime](slides/isel-AVE-2021-week3-types-at-runtime.pdf)
