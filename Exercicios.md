@@ -50,7 +50,7 @@ bool res2 = eq2.AreEqual(s1, s2); // res2 = true se s1 e s2 tiverem o mesmo Nr e
 
 ## Exercício 2 - Reflection and _custom attributes_
 
-No exemplo dado neste exercício considere as classe `Student` definida por:
+No exemplo dado neste exercício considere a classe `Student` definida por:
 
 
 ```csharp
