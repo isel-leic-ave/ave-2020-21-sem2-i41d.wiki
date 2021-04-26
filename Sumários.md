@@ -214,6 +214,8 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
 * `interface IGetter { string GetName(); object GetValue(object target);}`
 * Distinct implementations: `GetterField`, `GetterMethod`, ...
 * **Must use the same approach on FireMapper Workout with an interface specifying the way of dealing with properties**
+***
+* SLIDES: [isel-AVE-2021-week3-types-at-runtime](slides/isel-AVE-2021-week3-types-at-runtime.pdf)
 
 ## <a name="aula-15">Lesson 15 - Intermediate Language</a>
 
@@ -222,3 +224,6 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
 * Operators `st...` and `ld...`.
 * `call` operator.
 * Compile with optimizations: `dotnet build -c release`
+***
+* SLIDES: [isel-AVE-2021-week5-IL](slides/isel-AVE-2021-week5-IL.pdf)
+
