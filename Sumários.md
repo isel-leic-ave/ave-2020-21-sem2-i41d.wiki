@@ -263,7 +263,7 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
      dynamically generated class. E.g. `StudentNameGetter`, `StudentNumberGetter`.
      **Notice: these classes do not use Reflection**
   3. Compile those classes from 2. and check the resulting IL.
-  4. Develop a dynamic builder that produces similar implementations to the IL from 3.
+  4. Develop a dynamic builder that produces similar implementations to the IL from 3, i.e. `CreateIGetterFor`
   5. Save the resulting `dll` and check its correctness through `PEVerify.exe`
 ***
 * SLIDES: [isel-AVE-2021-week6-meta-programming](slides/isel-AVE-2021-week6-meta-programming.pdf)
