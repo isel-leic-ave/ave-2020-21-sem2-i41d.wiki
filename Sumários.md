@@ -17,6 +17,10 @@
 * _26-04-2024_ - [Lesson 14 - `Log` `--->` `IGetter`](#aula-14)
 * _26-04-2024_ - [Lesson 15 - Intermediate Language](#aula-15)
 * _28-04-2024_ - [Lesson 16 -  Meta-programming and `System.Reflection.Emit`](#aula-16)
+* _03-05-2024_ - [Lesson 17 - Meta-programming Logger](#aula-17)
+* _03-05-2024_ - [Lesson 18 - Meta-programming Logger](#aula-18)
+
+
 
 **Reference**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/)
