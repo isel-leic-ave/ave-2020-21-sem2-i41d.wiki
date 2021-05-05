@@ -19,6 +19,7 @@
 * _28-04-2024_ - [Lesson 16 -  Meta-programming and `System.Reflection.Emit`](#aula-16)
 * _03-05-2024_ - [Lesson 17 - Meta-programming Logger](#aula-17)
 * _03-05-2024_ - [Lesson 18 - Meta-programming Logger](#aula-18)
+* _03-05-2024_ - [Lesson 19 - Meta-programming Logger](#aula-19)
 
 
 
@@ -267,3 +268,9 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
   5. Save the resulting `dll` and check its correctness through `PEVerify.exe`
 ***
 * SLIDES: [isel-AVE-2021-week6-meta-programming](slides/isel-AVE-2021-week6-meta-programming.pdf)
+
+## <a name="aula-18">Lesson 19 - Meta-programming Logger</a>
+
+* Refactor `CreateIGetterFor` to `CreateIGetterFor(Type domain, MemberInfo member)`;
+* `AbstractLog` with two implementations: `Log` and `LogDynamic`;
+* `AbstractLog` implements `LogMembers()` and has abstract method `GetMembers()`;
