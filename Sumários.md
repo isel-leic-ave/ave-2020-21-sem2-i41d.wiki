@@ -19,8 +19,10 @@
 * _28-04-2024_ - [Lesson 16 -  Meta-programming and `System.Reflection.Emit`](#aula-16)
 * _03-05-2024_ - [Lesson 17 - Meta-programming Logger](#aula-17)
 * _03-05-2024_ - [Lesson 18 - Meta-programming Logger](#aula-18)
-* _03-05-2024_ - [Lesson 19 - Meta-programming Logger](#aula-19)
-
+* _05-05-2024_ - [Lesson 19 - Meta-programming Logger](#aula-19)
+* _10-04-2024_ - Lab 6 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _10-04-2024_ - Lab 7 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _12-05-2024_ - [Lesson 22 - Instances (Chap 5 Instances - Essential .Net)](#aula-22)
 
 
 **Reference**: [Essential .NET, Volume 1: The Common Language
@@ -269,8 +271,29 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
 ***
 * SLIDES: [isel-AVE-2021-week6-meta-programming](slides/isel-AVE-2021-week6-meta-programming.pdf)
 
-## <a name="aula-18">Lesson 19 - Meta-programming Logger</a>
+## <a name="aula-19">Lesson 19 - Meta-programming Logger</a>
 
 * Refactor `CreateIGetterFor` to `CreateIGetterFor(Type domain, MemberInfo member)`;
 * `AbstractLog` with two implementations: `Log` and `LogDynamic`;
 * `AbstractLog` implements `LogMembers()` and has abstract method `GetMembers()`;
+
+## <a name="aula-22">Lesson 22 - Instances (Chap 5 Instances - Essential .Net)</a>
+
+* Categories of Types: **Value Types** and **Reference Types**;
+* Values versus Objects;
+* Object **layout**;
+* Object _header_: `sync#` and `htype` (_Type Handle_)
+* Runtime type information -- `COREINFO_CLASS_STRUCT`
+* Value types extend from `System.ValueType`;
+* User-defined value types cannot be further extended.
+***
+* **Reference Types** are instantiated in Csharp with `new` `=>` IL `newobj`
+* **Value Types** **are NOT instantiated**, but **initialized** instead:
+   * Invoking the parameterless constructor of a value type results in a `initobj`;
+   * `initobj` initialize all fields with default values (0 or `null`).
+* Conversion Ref Type `<=>` Value Type -- **boxing** and **unboxing**.
+* **primitive** types can be either **Value Types** or **Reference Types**, e.g. `int`, `string`, etc.
+* !!! .Net: `int` `<=>` `System.Int32` -- there is NO conversion
+* !!! In Java: `int` `!=` `java.lang.Integer` -- there is **boxing** or **unboxing**.
+***
+* SLIDES: [isel-AVE-2021-week7-instances](slides/isel-AVE-2021-week7-instances.pdf)
