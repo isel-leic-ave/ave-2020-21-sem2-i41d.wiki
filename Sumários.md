@@ -25,7 +25,7 @@
 * _12-05-2024_ - [Lesson 22 - Instances (Chap 5 Instances - Essential .Net)](#aula-22)
 * _17-04-2024_ - Lab 8 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
 * _17-04-2024_ - Lab 9 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
-* _19-05-2024_ - Lesson 25 - Methods
+* _19-05-2024_ - [Lesson 25 - Methods (Chap 6 Methods - Essential .Net)](#aula-25)
 
 
 **Reference**: [Essential .NET, Volume 1: The Common Language
