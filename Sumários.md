@@ -300,3 +300,26 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
 * !!! In Java: `int` `!=` `java.lang.Integer` -- there is **boxing** or **unboxing**.
 ***
 * SLIDES: [isel-AVE-2021-week7-instances](slides/isel-AVE-2021-week7-instances.pdf)
+
+## <a name="aula-25">Lesson 25 - Instances and Methods (Chap 5 Instances and Chap 6 Methods- Essential .Net)</a>
+
+* **Reference Types** are instantiated in C# through `new` => IL `newobj`
+  1. Allocates storage on Heap
+  2. Initializes space with zeros + Header (htype pointing to RTTI)
+  3. Calls the constructor
+  * Returns the reference of newbie instance
+* **Value tyoes** are **NOT instantiated** but only **initialized**:
+   * Calling the parameterless constructor in C# results in `initobj` (initializes fields with `0`/`null`)
+* Details about IL `ldloca`
+* Example with `ldloca` and `initobj`
+* e.g. Given `Point` as  _struct_ then calling `new Point(8, 9)` is NOT `initobj` but `call Point::ctor(...)` instead.
+* Structs cannot contain explicit parameterless constructors!
+***
+* Remember _instance_ methods and _virtual_ methods (`virtual` in C#).
+* Overriding methods require `override` keyword in C#.
+* `callvirt` not only for _virtual_ methods, but also to call any _instance_ methods on references.
+* `callvirt` performs an additional verification to check target (i.e. `this`) is not `null`.
+* Value types does not require that verification because they are non-null.
+* Instance methods on Value Types are called with `call` because they are non-virtual and their target cannot be `null`.
+***
+* SLIDES: [isel-AVE-2021-week7-instances](slides/isel-AVE-2021-week7-instances.pdf)
