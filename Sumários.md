@@ -8,24 +8,27 @@
 * _24-03-2021_ - [Lesson 06 - _Custom Attributes_ (Cap 4.4 Essential .Net)](#aula-06)
 * _31-03-2021_ - [Briefing on 1st Workout - _FireMapper_](slides/FireMapper.pdf)
 * _07-04-2021_ - [Lesson 07 - Types at Runtime (Cap 4.1 Essential .Net)](#aula-07)
-* _12-04-2024_ - Lab 1 on 1st Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
-* _12-04-2024_ - Lab 2 on 1st Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
-* _14-04-2024_ - Lab 3 on 1st Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
-* _19-04-2024_ - Lab 4 Validation on 1st Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
-* _19-04-2024_ - Lab 5 Validation on 1st Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
-* _21-04-2024_ - Lesson 13 - Reflection and Type System [Exercises](Exercicios)
-* _26-04-2024_ - [Lesson 14 - `Log` `--->` `IGetter`](#aula-14)
-* _26-04-2024_ - [Lesson 15 - Intermediate Language](#aula-15)
-* _28-04-2024_ - [Lesson 16 -  Meta-programming and `System.Reflection.Emit`](#aula-16)
-* _03-05-2024_ - [Lesson 17 - Meta-programming Logger](#aula-17)
-* _03-05-2024_ - [Lesson 18 - Meta-programming Logger](#aula-18)
-* _05-05-2024_ - [Lesson 19 - Meta-programming Logger](#aula-19)
-* _10-04-2024_ - Lab 6 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
-* _10-04-2024_ - Lab 7 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
-* _12-05-2024_ - [Lesson 22 - Instances (Chap 5 Instances - Essential .Net)](#aula-22)
-* _17-04-2024_ - Lab 8 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
-* _17-04-2024_ - Lab 9 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
-* _19-05-2024_ - [Lesson 25 - Methods (Chap 6 Methods - Essential .Net)](#aula-25)
+* _12-04-2021_ - Lab 1 on 1st Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _12-04-2021_ - Lab 2 on 1st Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _14-04-2021_ - Lab 3 on 1st Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _19-04-2021_ - Lab 4 Validation on 1st Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _19-04-2021_ - Lab 5 Validation on 1st Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _21-04-2021_ - Lesson 13 - Reflection and Type System [Exercises](Exercicios)
+* _26-04-2021_ - [Lesson 14 - `Log` `--->` `IGetter`](#aula-14)
+* _26-04-2021_ - [Lesson 15 - Intermediate Language](#aula-15)
+* _28-04-2021_ - [Lesson 16 -  Meta-programming and `System.Reflection.Emit`](#aula-16)
+* _03-05-2021_ - [Lesson 17 - Meta-programming Logger](#aula-17)
+* _03-05-2021_ - [Lesson 18 - Meta-programming Logger](#aula-18)
+* _05-05-2021_ - [Lesson 19 - Meta-programming Logger](#aula-19)
+* _10-04-2021_ - Lab 6 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _10-04-2021_ - Lab 7 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _12-05-2021_ - [Lesson 22 - Instances (Chap 5 Instances - Essential .Net)](#aula-22)
+* _17-04-2021_ - Lab 8 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _17-04-2021_ - Lab 9 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _19-05-2021_ - [Lesson 25 - Methods (Chap 6 Methods - Essential .Net)](#aula-25)
+* _26-05-2021_ - Lab 10 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _26-05-2021_ - Lab 11 on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _19-05-2021_ - [Lesson 28 - Benchmark performance evaluation](#aula-28)
 
 
 **Reference**: [Essential .NET, Volume 1: The Common Language
@@ -323,3 +326,19 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
 * Instance methods on Value Types are called with `call` because they are non-virtual and their target cannot be `null`.
 ***
 * SLIDES: [isel-AVE-2021-week7-instances](slides/isel-AVE-2021-week7-instances.pdf)
+
+## <a name="aula-28">Lesson 28 - Benchmark performance evaluation</a>
+
+* Performance Evaluation and Benchmarking
+* Benchmarking checks Performance **!=** Unit tests checks correction
+* E.g. Compare `Log` (Reflection) with `LogDynamic`
+* Performance evaluation requirements:
+  * Focus on CPU bound operations
+  * Eliminate overheads, such as, initializing instances, setup, bootstrap, etc.
+  * Avoid IO operations, such as standard output, networking, etc...
+  * Reduce the VM side-effects `=>` execute many iterations
+* Results approaches: Average, Standard deviation or the best result.
+* Results units: Durations in milliseconds, seconds, whatever... or Throughput - number of operations in a time slot, e.g. ops/ms, ops/sec
+* NBench - implementing a performance measure tool.
+***
+* SLIDES: [isel-AVE-2021-week8-performance-evaluation](slides/isel-AVE-2021-week8-performance-evaluation.pdf)
