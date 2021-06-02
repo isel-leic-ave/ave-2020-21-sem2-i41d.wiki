@@ -350,8 +350,9 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
 
 * Add support to `IFormatter` feature at `Log` (reflect).
 * **Do not change AbstractLog**.
-* You can:
+* You may:
   * override the `ShouldLog` method.
   * Implement new classes.
+  * change the `ToLogAtribute`
 ***
 * SLIDES: [isel-AVE-2021-week9-exercise](slides/isel-AVE-2021-week9-exercise.pdf)
