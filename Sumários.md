@@ -354,5 +354,9 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
   * override the `ShouldLog` method.
   * Implement new classes.
   * change the `ToLogAtribute`
+* Step 1: Implement the formatter feature admitting that `IFormatter` class has a parameter less constructor.
+  * e.g. `[ToLog(typeof(LogFormatterFirstName))` or `[ToLog(typeof(LogFormatterTruncate))]`
+* Step 2: Enable the use of `IFormatter` through a constructor  with parameters:
+  * e.g. `[ToLog(typeof(LogFormatterTruncate), "1")]`
 ***
 * SLIDES: [isel-AVE-2021-week9-exercise](slides/isel-AVE-2021-week9-exercise.pdf)
