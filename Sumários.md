@@ -348,7 +348,31 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
 
 ## <a name="aula-31">Lesson 31 - Logger exercise</a>
 
-* Add support to `IFormatter` feature at `Log` (reflect).
+* Given `interface IFormatter { object Format(object val);}` add support to `IFormatter` feature at `Log` (reflect), such as:
+```csharp
+class LogFormatterFirstName : IFormatter {
+  public object Format(object val) => ((string) val).Split(' ')[0];
+}
+public class Student {
+  [ToLog] public readonly int nr;
+  [ToLog(typeof(LogFormatterFirstName))] public readonly string name;
+  ...
+}
+...
+class LogFormatterTruncate : IFormatter {
+  private readonly int decimals;
+  public LogFormatterTruncate(int decimals) { this.decimals = decimals; }
+  public object Format(object val) => return Math.Round((double) val, decimals);
+}
+public class Point{
+    [ToLog] public readonly int x;
+    [ToLog] public readonly int y;
+    [ToLog(typeof(LogFormatterTruncate), "1")] public double GetModule() {
+        return System.Math.Sqrt(x*x + y*y);
+    }
+    ...
+}
+```
 * **Do not change AbstractLog**.
 * You may:
   * override the `ShouldLog` method.
