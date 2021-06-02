@@ -31,6 +31,7 @@
 * _19-05-2021_ - [Lesson 28 - Benchmark performance evaluation](#aula-28)
 * _31-05-2021_ - Lab 12 Validation on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
 * _31-05-2021_ - Lab 13 Validation on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
+* _02-06-2021_ - [Lesson 31 - Logger exercise](#aula-31)
 
 
 **Reference**: [Essential .NET, Volume 1: The Common Language
@@ -344,3 +345,13 @@ return m.MemberType == MemberTypes.Method  && (m as MethodInfo).GetParame
 * NBench - implementing a performance measure tool.
 ***
 * SLIDES: [isel-AVE-2021-week8-performance-evaluation](slides/isel-AVE-2021-week8-performance-evaluation.pdf)
+
+## <a name="aula-31">Lesson 31 - Logger exercise</a>
+
+* Add support to `IFormatter` feature at `Log` (reflect).
+* **Do not change AbstractLog**.
+* You can:
+  * override the `ShouldLog` method.
+  * Implement new classes.
+***
+* SLIDES: [isel-AVE-2021-week9-exercise](slides/isel-AVE-2021-week9-exercise.pdf)
