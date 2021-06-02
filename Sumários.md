@@ -365,12 +365,12 @@ class LogFormatterTruncate : IFormatter {
   public object Format(object val) => return Math.Round((double) val, decimals);
 }
 public class Point{
-    [ToLog] public readonly int x;
-    [ToLog] public readonly int y;
-    [ToLog(typeof(LogFormatterTruncate), "1")] public double GetModule() {
-        return System.Math.Sqrt(x*x + y*y);
-    }
-    ...
+  [ToLog] public readonly int x;
+  [ToLog] public readonly int y;
+  [ToLog(typeof(LogFormatterTruncate), "1")] public double GetModule() {
+      return System.Math.Sqrt(x*x + y*y);
+  }
+  ...
 }
 ```
 * **Do not change AbstractLog**.
