@@ -32,6 +32,8 @@
 * _31-05-2021_ - Lab 12 Validation on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
 * _31-05-2021_ - Lab 13 Validation on 2nd Workout [FireMapper](https://github.com/isel-leic-ave/FireMapper/)
 * _02-06-2021_ - [Lesson 31 - Logger exercise](#aula-31)
+* _07-06-2021_ - [Lesson 32 - Sequences](#aula-32)
+* _07-06-2021_ - [Lesson 33 - Sequences and Delegates](#aula-33)
 
 
 **Reference**: [Essential .NET, Volume 1: The Common Language
@@ -386,7 +388,7 @@ public class Point{
 * SLIDES: [isel-AVE-2021-week9-exercise](slides/isel-AVE-2021-week9-exercise.pdf)
 
 
-## <a name="aula-32">Aula 32 - Sequences</a>
+## <a name="aula-32">Lesson 32 - Sequences</a>
 * **Sequences** or Streams, e.g. `[]`, `IList`, `IEnumerable`, ..
 * Implementing utility functions for sequences: _convert_ and _filter_ 
 * Stream pipelines composition
@@ -400,7 +402,7 @@ public class Point{
    * `interface Predicate { bool Invoke(object item); }`
    * `interface Function { object Invoke(object item); }`
 
-## <a name="aula-33">Aula 33 - Sequences and Delegates</a>
+## <a name="aula-33">Lesson 33 - Sequences and Delegates</a>
 
 * **Version 3**: Use  **delegate** rather than _interface_ for `Function` and `Predicate`.
 * A _delegate_ instance contains a _method handle_ (i.e. method reference)
