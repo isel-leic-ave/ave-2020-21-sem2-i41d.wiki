@@ -384,3 +384,26 @@ public class Point{
   * e.g. `[ToLog(typeof(LogFormatterTruncate), "1")]`
 ***
 * SLIDES: [isel-AVE-2021-week9-exercise](slides/isel-AVE-2021-week9-exercise.pdf)
+
+
+## <a name="aula-32">Aula 32 - Sequences</a>
+* **Sequences** or Streams, e.g. `[]`, `IList`, `IEnumerable`, ..
+* Implementing utility functions for sequences: _convert_ and _filter_ 
+* Stream pipelines composition
+***
+* **Workout**: Given an `IEnumerable` get a new sequence with the first name of all students beginning with a "D" and number greater than 47000.
+* **Version 1**: `ConvertToStudents`, `ConvertToName`, `FilterNameStartsWith` e `FilterWithNumberGreaterThan`.
+* **Version 2**: Remove the dependency of the domain with a single `Convert` and `Filter`:
+    * `IEnumerable Convert(IEnumerable src, Function mapper)`
+    * `IEnumerable Filter(IEnumerable src, Predicate conv)`
+* Interfaces `Function` and `Predicate`: 
+   * `interface Predicate { bool Invoke(object item); }`
+   * `interface Function { object Invoke(object item); }`
+
+## <a name="aula-33">Aula 33 - Sequences and Delegates</a>
+
+* **Version 3**: Use  **delegate** rather than _interface_ for `Function` and `Predicate`.
+* A _delegate_ instance contains a _method handle_ (i.e. method reference)
+* _Delegate_ is a _type safe_ wrapper for a _method handle_
+* That method can be invoked through the delegate E.g. for `Function f` then we may `f.Invoke(n)`. 
+* `f.Invoke(n)` `<=>` `f(n)`
