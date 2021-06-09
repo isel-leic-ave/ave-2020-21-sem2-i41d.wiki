@@ -34,7 +34,7 @@
 * _02-06-2021_ - [Lesson 31 - Logger exercise](#aula-31)
 * _07-06-2021_ - [Lesson 32 - Sequences](#aula-32)
 * _07-06-2021_ - [Lesson 33 - Sequences and Delegates](#aula-33)
-
+* _09-06-2021_ - [Lesson 34 - Delegates and lambda expressions](#aula-34)
 
 **Reference**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/)
