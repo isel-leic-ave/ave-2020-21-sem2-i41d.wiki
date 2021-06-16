@@ -37,7 +37,7 @@
 * _09-06-2021_ - [Lesson 34 - Delegates and lambda expressions](#aula-34)
 * _14-06-2021_ - [Lesson 35 - Sequences  _Eager versus Lazy_](#aula-35)
 * _14-06-2021_ - [Lesson 36 - Sequences _generators_ `yield`](#aula-36)
-* _16-06-2021_ - [Lesson 37 - Generic methods (CHap 12 CLR via C#)](#aula-37)
+* _16-06-2021_ - [Lesson 37 - Generic methods (Chapter 12 CLR via C#)](#aula-37)
 
 
 
@@ -448,7 +448,7 @@ public class Point{
 ***
 * SLIDES: [isel-AVE-2021-week10-sequences](slides/isel-AVE-2021-week10-sequences.pdf)
 
-## <a name="aula-37">Lesson 37 - Generic methods (CHap 12 CLR via C#)</a>
+## <a name="aula-37">Lesson 37 - Generic methods (Chapter 12 CLR via C#)</a>
 
 * Generics:
    * Generic classes - classes with _type parameters_
