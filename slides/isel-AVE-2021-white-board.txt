@@ -1,0 +1,20 @@
+class A { int Foo { get {... } } set {...}} // Explicit
+class A { int Foo { get; }}      set;  }    // Implicit || Auto-implemented properties
+
+Implicit => O Compilador escreve/gera o que o Programador nao escreve.
+
+foreach(Object elem : src)
+for(IEnumerator iter = src.GetEnumerator(); iter.MoveNext();) { Object elem = iter.Current; ....}
+
+0. O que é uma propriedade? R: É um ou dois métodos.
+
+1. O numero de propriedades            influencia o espaço ocupado por um objecto? Não.
+2. O numero de propriedades implícitas influencia o espaço ocupado por um objecto? Sim.
+3. O numero de propriedades explícitas influencia o espaço ocupado por um objecto? Não.
+
+
+O espaço do object depende do numero e tipo de campos de instância do objeto 
+
+
+
+
