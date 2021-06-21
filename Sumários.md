@@ -513,11 +513,16 @@ validator1.Validate(s); // => succesful
 validator2.Validate(s); // => ValidationException
 ```
 
+Exercício 1:
+
 1. [1] (_warmup_) Implemente a classe `Above18`, que retorna `true` se o valor recebido por
 parâmetro for superior a 18, ou `false` caso contrário.
 1. [2] Implemente a classe `Validator<T>` tendo em conta que o método `Validate`
-lança a exceção `ValidationException`, se falhar alguma das regras. 
-1. [2] Sem alterar o código escrito anteriormente, acrescente o necessário para
+lança a exceção `ValidationException`, se falhar alguma das regras.
+
+Exercício 2:
+
+1. [2] **Sem alterar o código escrito anteriormente**, acrescente o necessário para
 que seja suportada a adição de regras na forma de delegates do tipo `Func<W, bool>`,
 conforme demonstra o exemplo seguinte. Se a propriedade indicada não for
 do tipo W, então é lançada a exceção `TypeMismatchException`.
